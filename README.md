@@ -26,4 +26,5 @@ pada dataset UCI Individual Household Electric Power Consumption.
 - Ukuran uji: 500, 1.000, 2.000, 4.000, 8.000 bacaan pertama dari segmen kronologis terpanjang; 5 ulangan per kondisi, diambil waktu terkecil.
 - Waktu eksekusi bergantung pada mesin dan kondisi runtime; jumlah perbandingan dan hasil periode bersifat deterministik.
 - Hasil acuan pada dataset lengkap: periode 18/12/2007 06:53 sampai 13/01/2008 18:59 (38.167 menit), kelebihan energi 328,28 kWh.
-- Spesifikasi mesin pada hasil yang dilaporkan: Google Colab CPU, Intel Xeon @ 2,20 GHz, RAM 12,67 GiB, Python 3.13.18.
+- Spesifikasi mesin pengukuran pada hasil yang dilaporkan: Google Colab CPU, Intel Xeon @ 2,20 GHz, RAM 12,67 GiB, Python 3.13.18.
+- Perangkat penyusun kode: ASUS TUF, AMD Ryzen 7 7435HS, RAM 16 GB (tidak dipakai untuk pengukuran waktu).
